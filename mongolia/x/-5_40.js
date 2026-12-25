@@ -1,0 +1,1 @@
+C3D_EXTRA("-5_40",{"nm":[["Tsakhiriin uul"],["Artsag uul"],["Buduun Khar uul"],["Must"]],"b":{"7":{"p":"Q0yqAajX30"},"15":{"p":"Q2soMmcw20"},"23":{"p":"Q4YmY1iwW30"},"31":{"d":"26Wtg1ycs20p10c2r11b2"},"63":{"n":"66alv2wXX3uAa-266mv1w2q2a-266ua4vUu7a-266YMpa1y7a-266sf1dTgAa-2"}}});

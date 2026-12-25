@@ -1,0 +1,1 @@
+C3D_EXTRA("44_-8",{"nm":[["Vanimo - Indonesia Border Road"],["Wutung Primary School"],["Border SDA Church"],["Wutung Catholic Church"]],"b":{"3":{"n":"20yKccc1YAse4","p":"42sSkZc12i14dAq50i16sCj30"}}});

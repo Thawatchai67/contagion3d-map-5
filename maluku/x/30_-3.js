@@ -1,0 +1,1 @@
+C3D_EXTRA("30_-3",{"nm":[["SMA Negeri 10 Halmahera Utara"],["Remote monument"],["GMIH Bukit Sion"]],"b":{"48":{"p":"40mWp2my80"},"49":{"d":"8AeWg2kzH0508n1AY2l18X2507"},"50":{"p":"Q2qlj2wcP0i14js2G0"}}});

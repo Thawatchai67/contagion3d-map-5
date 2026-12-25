@@ -1,0 +1,1 @@
+C3D_EXTRA("-25_2",{"nm":[["Boduthakurufaanu Magu"],["Uligamu School"],["Maldives Customs Service - Uligan Branch"],["Uligamu Magistrate Court"],["Secretariat of the Uligan Council"],["Masjid Al-Moosa Ali"],["Masjidul Hudha"],["Old women's mosque"],["Kudakudhinge Park"]],"b":{"56":{"n":"80Ylw2cW8-6Wn3","p":"42ggw2il80C4Z2z40C6Se30C8E40g1A4b60g1Cm1u40g1Eqz6le70m1Gxv6cX70"}}});

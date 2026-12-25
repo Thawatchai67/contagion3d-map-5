@@ -1,0 +1,1 @@
+C3D_EXTRA("6_37",{"nm":[["M IX Fortress"],["M VIII Fortress"],["M VII Fortress"],["M VI Fortress"],["Garrison"]],"b":{"1":{"p":"Q0ib1iuE2"},"9":{"p":"Q2uxDetI2"},"17":{"p":"Q4acSuaN2"},"34":{"p":"Q6gZy1qbX12"},"42":{"p":"Q8wYe2cuX12"}}});

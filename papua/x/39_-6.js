@@ -1,0 +1,1 @@
+C3D_EXTRA("39_-6",{"nm":[["SMA Negeri 1 Biak Utara"],["Oreng river crossing"],["Church"],["Nice sand band river beach bay"]],"b":{"0":{"d":"06in2gYA07Ug15W1f1","p":"40yW4Y_70Q2hl1sa20i14sk2bo90"},"1":{"d":"06kl3srD09GO7GN","p":"Q6am3wtD0i14dv1ik20"}}});

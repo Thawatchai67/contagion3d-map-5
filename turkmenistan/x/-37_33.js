@@ -1,0 +1,1 @@
+C3D_EXTRA("-37_33",{"nm":[["Han Köpri"],["Аэродром Охотнечий Клуб Туркменистан"],["Cheikh Mansur Sanctuary"],["Sheykh Mansur"],["Muhammet Mansur Şyh zyýarathanasy"]],"b":{"16":{"d":"86ugSi_70JBUH9T","n":"80agSY_7a2o2"},"18":{"p":"o12aXRmyO4"},"51":{"d":"86uaq2aZi10RBg1T9f1"},"58":{"p":"Q4mmu2y_P0Q6cq2o10g18lq2p10"}}});

@@ -1,0 +1,1 @@
+C3D_EXTRA("32_-7",{"nm":[["SD Inpres 25 Tolobi"],["SMA Negeri 2 Raja Ampat"],["SD YPK Ebenheizer Dibalal"],["SMP Negeri 22 Raja Ampat"],["SD Negeri 28 Awat"],["SD YPK Bethel Deer"],["SD Negeri 37 Mikiran"]],"b":{"46":{"p":"40aue2yvn20"},"49":{"p":"42etm2-pG0"},"54":{"p":"44quj2cco2046Y8e4048oFbP04A-y3kd104Co3bI0"}}});

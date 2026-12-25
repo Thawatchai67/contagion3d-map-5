@@ -1,0 +1,1 @@
+C3D_EXTRA("32_-13",{"nm":[["SD Negeri Sinairusi"],["SMP Negeri Sinairusi"],["SD Inpres Lewah"],["Puskesmas"],["Balai Desa Lewah"],["Gereja Betlehem"],["Balai Penyuluhan KB Kecamatan Babar Timur"]],"b":{"32":{"d":"06uow1-gB04c1q14e1p1"},"33":{"d":"66odw1yqD05JS5LR"},"43":{"p":"40gnW2y_h1042CU044sn3bN086Lm30C8Nx10k1AS20"},"48":{"p":"CC-gq2kk90"}}});

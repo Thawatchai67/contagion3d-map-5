@@ -1,0 +1,1 @@
+C3D_EXTRA("14_44",{"nm":[["Dadal-Norovlin"],["Dadal"],["Deluun Boldog - Monument commemorating birth of Chinggus Kha"],["Chingis khaanii kheshee"]],"b":{"32":{"n":"40woy1-K-4gi2","p":"o12uon1uk10"},"40":{"d":"86oX-1ot20M2SK2R","p":"Q4sv-1ea50Q6-Z1fx10"}}});

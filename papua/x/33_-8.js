@@ -1,0 +1,1 @@
+C3D_EXTRA("33_-8",{"nm":[["Emi Point"],["SMA Negeri 4 Raja Ampat"],["Tim's Point"],["Masjid Nurul Islam"],["Masjid Nurul Huda"],["Balbullol"]],"b":{"14":{"p":"Q0kyIker20"},"23":{"p":"42ijQgXz20"},"30":{"p":"Q4cej1-Wi20"},"31":{"p":"g16uwd1-lz20g18eCjm10"},"47":{"p":"QA-kY2s--20"}}});

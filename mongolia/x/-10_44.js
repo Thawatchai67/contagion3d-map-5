@@ -1,0 +1,1 @@
+C3D_EXTRA("-10_44",{"nm":[["Maltchen Peak 3 borders viewpoint (20 m east)"],["Hiliin bagana"],["President's ovoo"],["Оленные камни Аргамджи"],["укок"]],"b":{"57":{"p":"Q0skr2wtG0Q2-Z3mE0Q4sl7Xr30"},"58":{"p":"Q6Wfw2qtR0"},"16":{"p":"Q8asZ1kXC0"}}});

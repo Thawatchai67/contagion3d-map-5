@@ -1,0 +1,1 @@
+C3D_EXTRA("30_-7",{"nm":[["Masjid Nurul Islam"],["SMA Negeri 6 Halmahera Selatan"]],"b":{"26":{"d":"66mZf1enX10FCODAN"},"27":{"d":"66yae1Wwb10GLa1ELZ1A6aW2iq500KQ2IP"},"34":{"p":"g10-ix1syQ0"},"38":{"d":"A6wkw1idj20LNg1JNf1"},"45":{"d":"66qbe2oc_10GDSEDR","p":"42od-1-dW20"}}});

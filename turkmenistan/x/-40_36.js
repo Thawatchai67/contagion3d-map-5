@@ -1,0 +1,1 @@
+C3D_EXTRA("-40_36",{"nm":[["P-21"],["Döwgala"],["Ibrahim Edhem monument"]],"b":{"55":{"n":"60ewj2y_t2w1oy260uj1mNg2oy260ki1kPg2oy260ii1kPg2oy260ii1kPg2oy260ii1kPg2oy2"},"56":{"p":"Q2qsw2-W80"},"63":{"n":"60got2Wmz2g2oy260kn1aJo1oy260ct1q2g1oy260iq1sEg1oy260gq1sEg1oy260gq1qEg1oy260iq1sEg1oy2","p":"Q4obX3e-_20"}}});

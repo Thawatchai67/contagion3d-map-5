@@ -1,0 +1,1 @@
+C3D_EXTRA("-9_36",{"nm":[["破城子遗址"],["Lop Nur Test Site"]],"b":{"20":{"p":"Q0abY1yux10"},"21":{"d":"46ccZ1-cz10X1Am1X1Al1"},"29":{"p":"Q2aob1Yea24"},"36":{"d":"66yan1uWv10c19q1c19p1"},"37":{"d":"6Ckio1Y_a20e3Gi4I20E20400c3Qh4"}}});

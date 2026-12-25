@@ -1,0 +1,1 @@
+C3D_EXTRA("20_45",{"nm":[["Краснокаменск — Забайкальск"]],"b":{"24":{"n":"40iWm1cAa3qz2"},"32":{"n":"40cun1uUk1qz240mk1gTY3qz240yl1ySo2qz240yp1wPc2qz240iw1cIEqz240mX2AcBqz240cX2a3Gqz2"},"40":{"n":"40oe-1gj4Cqz240iX2Y32qz240oX220qz240w-1m9-1qz240eo1YRo2qz240ep1iQi2qz240yn1mRq2qz2"},"48":{"n":"40-qg2Wb8m1qz240w_1Y9Kqz240sx1WGW2qz240k-1wA4qz2"}}});
